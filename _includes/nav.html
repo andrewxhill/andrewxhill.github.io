@@ -23,6 +23,11 @@
                     <a href="{{ page.url | prepend: site.baseurl }}">{{ page.title }}</a>
                 </li>
                 {% endif %}{% endfor %}
+                {% if site.linkedin_username %}
+                <li>
+                    <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">LinkedIn</a>
+                </li>
+                {% endif %}
             </ul>
         </div>
         <!-- /.navbar-collapse -->

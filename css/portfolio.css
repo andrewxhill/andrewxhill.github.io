@@ -81,7 +81,6 @@ h1, h2, h3, h4 { line-height: 1.2; }
 .resume .tag { color: var(--accent); font-size: 17px; margin-bottom: 14px; line-height: 1.6; }
 .resume .contact { display: flex; flex-wrap: wrap; gap: 4px 18px; color: var(--muted); font-size: 13px; }
 .resume .contact a { color: inherit; }
-.resume .summary { max-width: 86ch; margin-bottom: 28px; }
 .resume .proof { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; margin-bottom: 44px; }
 .resume .proof > div { border-left: 2px solid var(--accent); padding-left: 13px; }
 .resume .proof b { display: block; font-size: 24px; line-height: 1.3; font-weight: 600; margin-bottom: 6px; letter-spacing: -.5px; }
