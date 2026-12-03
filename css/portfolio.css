@@ -60,6 +60,7 @@ h1, h2, h3, h4 { line-height: 1.2; }
 .work-section { padding-bottom: 76px; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .project { display: flex; flex-direction: column; padding: 30px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+.project-featured { grid-column: 1 / -1; }
 .project-kind { color: var(--muted); font-size: 12px; font-weight: 650; letter-spacing: .8px; text-transform: uppercase; margin-bottom: 14px; }
 .project h3 { font-size: 25px; font-weight: 600; margin-bottom: 16px; letter-spacing: -.5px; }
 .project h3 a { color: var(--ink); text-decoration: none; }
