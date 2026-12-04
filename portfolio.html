@@ -38,7 +38,7 @@ permalink: /portfolio/
         <div class="intro-links">
           <a class="button" href="mailto:andrewxhill@gmail.com">Email <span aria-hidden="true">↗</span></a>
           <a href="#work">Selected work <span aria-hidden="true">↓</span></a>
-          <a href="#resume">Read my résumé <span aria-hidden="true">↓</span></a>
+          <a id="resume" href="{{ site.baseurl }}/resume.pdf">Read my résumé <span aria-hidden="true">↓</span></a>
         </div>
       </section>
 
@@ -48,8 +48,8 @@ permalink: /portfolio/
           <span class="career-date">Nov 2016 – Nov 2026</span>
         </div>
         <p class="career-context">Previously Textile</p>
-        <div class="resume">
-          {% include portfolio-ceo.html hide_title=true %}
+        <div class="career-copy">
+          {% include portfolio-ceo.html %}
         </div>
       </section>
 
@@ -165,19 +165,6 @@ permalink: /portfolio/
         </div>
       </section>
 
-      <section class="resume-section" id="resume" aria-labelledby="resume-heading">
-        <div class="section-heading">
-          <h2 id="resume-heading">Full résumé</h2>
-          <a class="pdf-link" href="{{ site.baseurl }}/resume.pdf">Download PDF <span aria-hidden="true">↓</span></a>
-        </div>
-        <details class="resume-details" id="resume-details">
-          <summary>Read the full résumé</summary>
-          <div class="resume">
-            {% include portfolio-resume.html %}
-          </div>
-        </details>
-      </section>
-
       <section class="writing-section" id="writing" aria-labelledby="writing-heading">
         <div class="section-heading">
           <h2 id="writing-heading">Writing, interviews and press</h2>
@@ -239,12 +226,5 @@ permalink: /portfolio/
 
     <footer class="site-footer">Andrew Hill · Bay Area, CA</footer>
   </div>
-  <script>
-    const resumeDetails = document.getElementById('resume-details');
-    const openResume = () => { resumeDetails.open = true; };
-    document.querySelectorAll('a[href="#resume"]').forEach(link => link.addEventListener('click', openResume));
-    window.addEventListener('hashchange', () => { if (location.hash === '#resume') openResume(); });
-    if (location.hash === '#resume') openResume();
-  </script>
 </body>
 </html>
