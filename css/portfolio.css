@@ -90,10 +90,7 @@ h1, h2, h3, h4 { line-height: 1.2; }
 .resume .tag { color: var(--accent); font-size: 17px; margin-bottom: 14px; line-height: 1.6; }
 .resume .contact { display: flex; flex-wrap: wrap; gap: 4px 18px; color: var(--muted); font-size: 13px; }
 .resume .contact a { color: inherit; }
-.resume .proof { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; margin-bottom: 44px; }
-.resume .proof > div { border-left: 2px solid var(--accent); padding-left: 13px; }
-.resume .proof b { display: block; font-size: 24px; line-height: 1.3; font-weight: 600; margin-bottom: 6px; letter-spacing: -.5px; }
-.resume .proof small { display: block; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.resume .proofline { display: flex; flex-wrap: wrap; gap: 10px 24px; color: var(--muted); font-size: 15px; padding: 14px 0; margin-bottom: 28px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .resume > h3 { color: var(--accent); font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin: 38px 0 24px; }
 .resume .role { margin-bottom: 30px; }
 .resume .role-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 6px; }
@@ -118,10 +115,6 @@ h1, h2, h3, h4 { line-height: 1.2; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 14px 26px; font-size: 14px; }
 .site-footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); padding: 22px 0 28px; }
 
-@media (max-width: 900px) {
-  .resume .proof { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-
 @media (max-width: 700px) {
   .page-shell { width: calc(100% - 40px); }
   .site-header { padding: 22px 0; gap: 16px; }
@@ -139,8 +132,6 @@ h1, h2, h3, h4 { line-height: 1.2; }
   .resume-section { padding-top: 34px; }
   .resume-name { font-size: 27px; }
   .resume .tag { font-size: 16px; }
-  .resume .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-bottom: 34px; }
-  .resume .proof b { font-size: 23px; }
 }
 
 @media print {
@@ -155,7 +146,6 @@ h1, h2, h3, h4 { line-height: 1.2; }
   .project > p:not(.project-kind):not(.project-result) { font-size: 10pt; }
   .resume { font-size: 10pt; line-height: 1.5; }
   .resume .role { break-inside: avoid; }
-  .resume .proof { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .work-section { padding-bottom: 20px; }
   .resume-section { padding: 25px 0 0; }
   a { color: inherit; }
