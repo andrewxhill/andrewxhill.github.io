@@ -25,7 +25,7 @@ permalink: /portfolio/
       <nav aria-label="Main navigation">
         <a href="#work">Selected work</a>
         <a href="#resume">Résumé</a>
-        <a href="{{ site.baseurl }}/">Writing</a>
+        <a href="#writing">Writing &amp; press</a>
         <a href="{{ site.baseurl }}/about/">About</a>
       </nav>
     </header>
@@ -33,7 +33,7 @@ permalink: /portfolio/
     <main id="main">
       <section class="intro" aria-labelledby="intro-heading">
         <h1 id="intro-heading">Andrew Hill</h1>
-        <p class="pitch">I'm a researcher and builder working at the intersection of AI and data. My PhD at the University of Colorado focused on biodiversity informatics, and I taught at NYU's Interactive Telecommunications Program. I was Chief Science Officer at CartoDB, then co-founder and CEO of We Are Set for ten years, the company behind Textile and Recall. Now I work on one problem: getting AI to do real work on scientific and earth data. I want to see where AI can support the people doing this work, and where it fails them still. I lead the research and product teams that turn that into tools people use.</p>
+        <p class="pitch">I'm a researcher and builder working at the intersection of AI and data. My PhD at the University of Colorado focused on biodiversity informatics, and I taught at NYU's Interactive Telecommunications Program. I was Chief Science Officer at CartoDB, then co-founder and CEO of Recall Labs (previously Textile) for ten years. Now I work on one problem: getting AI to do real work on scientific and earth data.</p>
         <div class="intro-links">
           <a class="button" href="mailto:andrewxhill@gmail.com">Email <span aria-hidden="true">↗</span></a>
           <a href="#work">Selected work <span aria-hidden="true">↓</span></a>
@@ -49,8 +49,8 @@ permalink: /portfolio/
           <article class="project project-featured">
             <p class="project-kind">Multimodal AI + biodiversity</p>
             <h3><a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">How models reason about biodiversity</a></h3>
-            <p>I'm studying how multimodal models learn and use ecological knowledge. I tested how Qwen uses satellite photos and coordinates, looked inside the model, and edited its weights. I also trained a 27-million-parameter model from scratch to score where animals live using satellite data.</p>
-            <p class="project-result"><span>When photos and coordinates pointed to different answers</span><strong class="workflow">Qwen followed the photo in 35 of 40 tests asking whether a place was forest. It followed coordinates in 89 of 108 tests asking whether an animal was native there.</strong></p>
+            <p>I tested how multimodal models use coordinates and satellite photos to answer species-range questions. I traced errors inside Qwen, edited its weights, and trained a small model from scratch on satellite data.</p>
+            <p class="project-result"><span>Benchmark audit</span><strong class="workflow">A rule that says Yes on land nearly matched Fable on a published range benchmark: 78.1% versus 82.0%.</strong></p>
             <div class="project-links">
               <a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">Read the study <span aria-hidden="true">↗</span></a>
             </div>
@@ -59,7 +59,7 @@ permalink: /portfolio/
           <article class="project">
             <p class="project-kind">Computer vision</p>
             <h3><a href="{{ site.baseurl }}/frontier-model-weight-edits/">Wildlife model weight edits</a></h3>
-            <p>I gave frontier models a small vision model and asked them to edit its weights, without a training run. I published the code and four models.</p>
+            <p>I tested whether frontier models could improve a vision model by directly editing its weights, without a training run. Published four models, code and evaluation results.</p>
             <p class="project-result"><span>Camera-trap balanced accuracy</span><strong>64% → 82%</strong></p>
             <div class="project-links">
               <a href="{{ site.baseurl }}/frontier-model-weight-edits/">Study <span aria-hidden="true">↗</span></a>
@@ -70,32 +70,20 @@ permalink: /portfolio/
           <article class="project">
             <p class="project-kind">Model analysis</p>
             <h3><a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">From CLIP to BioCLIP 2</a></h3>
-            <p>BioCLIP 2 names species better than CLIP, and does worse at telling live animals from dead ones. I measured where that loss appears inside the model.</p>
-            <p class="project-result"><span>Species naming, 223 species, 5 example photos per species</span><strong>45.5% → 90.6%</strong></p>
+            <p>BioCLIP 2 improved species naming while losing accuracy on whether an animal was alive or dead. I measured where that loss appears inside the model.</p>
+            <p class="project-result"><span>Alive/dead balanced accuracy on held-out species, CLIP → BioCLIP 2</span><strong>92.1% → 85.7%</strong></p>
             <div class="project-links">
               <a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">Slides <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="project">
-            <p class="project-kind">LLM evaluation</p>
-            <h3><a href="https://github.com/recallnet/llm-tournament-benchmark">Beam</a></h3>
-            <p>I built Beam to compare how LLMs handle different tasks. It has 45 scenarios and three LLM judges.</p>
-            <p class="project-result"><span>Models ranked in the benchmark</span><strong>51 models</strong></p>
-            <div class="project-links">
-              <a href="https://github.com/recallnet/llm-tournament-benchmark">Code <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-
-          <article class="project">
-            <p class="project-kind">Coding agents</p>
-            <h3><a href="https://github.com/recallnet/air-coding-arena">Air Coding Arena</a></h3>
-            <p>I built Air Coding Arena to rank coding agents by the pull requests they get merged.</p>
-            <p class="project-result"><span>Work scored</span><strong class="workflow">Merged pull requests</strong></p>
-            <div class="project-links">
-              <a href="https://github.com/recallnet/air-coding-arena">Code <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
+        </div>
+        <div class="evaluation-tools">
+          <h3>Evaluation tools</h3>
+          <ul>
+            <li><a href="https://github.com/recallnet/llm-tournament-benchmark">Beam</a>: pairwise LLM evaluation across 45 scenarios.</li>
+            <li><a href="https://github.com/recallnet/air-coding-arena">Air Coding Arena</a>: coding-agent rankings based on merged pull requests.</li>
+          </ul>
         </div>
       </section>
 
@@ -106,6 +94,54 @@ permalink: /portfolio/
         </div>
         <div class="resume">
           {% include portfolio-resume.html %}
+        </div>
+      </section>
+
+      <section class="writing-section" id="writing" aria-labelledby="writing-heading">
+        <div class="section-heading">
+          <h2 id="writing-heading">Writing, interviews and press</h2>
+        </div>
+        <div class="writing-grid">
+          <div>
+            <h3>Writing</h3>
+            <ul class="coverage-list">
+              <li>
+                <a href="{{ site.baseurl }}/blog/2026/11/09/the-asymmetric-distribution-of-ai-in-conservation/">The asymmetric distribution of AI in conservation</a>
+                <span>2026</span>
+              </li>
+              <li>
+                <a href="https://medium.com/textileio/the-5-steps-to-end-to-end-encrypted-photo-storage-and-sharing-45ad4aad6b14">The 5 steps to end-to-end encrypted photo storage and sharing</a>
+                <span>Textile · 2018 · Co-authored with Carson Farmer and Sander Pick</span>
+              </li>
+            </ul>
+            <p><a href="{{ site.baseurl }}/">All posts on this site</a> · <a href="https://scholar.google.com/citations?user=UqUvFCUAAAAJ">Research publications</a></p>
+          </div>
+          <div>
+            <h3>Interviews and press</h3>
+            <ul class="coverage-list">
+              <li>
+                <a href="https://podcasts.apple.com/ae/podcast/how-ai-agents-will-change-the-future-of-work-andrew-hill/id1713227258?i=1000723908574">How AI Agents Will Change the Future of Work</a>
+                <span>Thinking On Paper · 2025 · Interview</span>
+              </li>
+              <li>
+                <a href="https://venturebeat.com/ai/windsurf-openais-potential-3b-bet-to-drive-the-vibe-coding-movement">Windsurf and the rise of AI coding</a>
+                <span>VentureBeat · 2025 · Quoted</span>
+              </li>
+              <li>
+                <a href="https://www.theguardian.com/technology/2018/sep/08/decentralisation-next-big-step-for-the-world-wide-web-dweb-data-internet-censorship-brewster-kahle">Decentralisation: the next big step for the world wide web</a>
+                <span>The Guardian · 2018 · Textile Photos</span>
+              </li>
+              <li>
+                <a href="https://geoawesome.com/maps-cartodb-and-open-source-interview-with-andrew-hill/">Maps, CartoDB and Open Source</a>
+                <span>Geoawesome · 2015 · Interview</span>
+              </li>
+              <li>
+                <a href="https://www.wired.com/2013/08/nyc-pluto-data-map-party/">New York's Mapping Elite Drool Over Newly Released Tax Lot Data</a>
+                <span>WIRED · 2013 · NYC mapping work</span>
+              </li>
+            </ul>
+            <p><a href="{{ site.baseurl }}/about/#press">More press coverage</a></p>
+          </div>
         </div>
       </section>
 
