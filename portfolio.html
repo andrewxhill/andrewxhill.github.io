@@ -23,8 +23,9 @@ permalink: /portfolio/
     <header class="site-header">
       <a class="wordmark" href="{{ site.baseurl }}/portfolio/">Andrew Hill</a>
       <nav aria-label="Main navigation">
+        <a href="#experience">Recall Labs</a>
+        <a href="#research">Current research</a>
         <a href="#work">Selected work</a>
-        <a href="#resume">Résumé</a>
         <a href="#writing">Writing &amp; press</a>
         <a href="{{ site.baseurl }}/about/">About</a>
       </nav>
@@ -41,60 +42,140 @@ permalink: /portfolio/
         </div>
       </section>
 
-      <section class="work-section" id="work" aria-labelledby="work-heading">
+      <section class="career-section" id="experience" aria-labelledby="experience-heading">
+        <div class="section-heading">
+          <h2 id="experience-heading">Co-founder and CEO, Recall Labs</h2>
+          <span class="career-date">Nov 2016 – Nov 2026</span>
+        </div>
+        <p class="career-context">Previously Textile</p>
+        <div class="resume">
+          {% include portfolio-ceo.html hide_title=true %}
+        </div>
+      </section>
+
+      <section class="work-section research-section" id="research" aria-labelledby="research-heading">
+        <div class="section-heading">
+          <h2 id="research-heading">Current research</h2>
+          <a href="{{ site.baseurl }}/">All recent posts</a>
+        </div>
+        <div class="project-grid">
+          <article class="project">
+<p class="project-kind">December 3, 2026</p>
+<h3><a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">How models reason about biodiversity</a></h3>
+<p>I tested how multimodal models use coordinates and satellite photos to answer species-range questions. I traced errors inside Qwen, edited its weights, and trained a small model from scratch on satellite data.</p>
+<p class="project-result"><span>Benchmark audit</span><strong class="workflow">A rule that says Yes on land nearly matched Fable on a published range benchmark: 78.1% versus 82.0%.</strong></p>
+<div class="project-links">
+<a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">Read the study <span aria-hidden="true">↗</span></a>
+</div>
+</article>
+
+          <article class="project">
+<p class="project-kind">November 19, 2026</p>
+<h3><a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">From CLIP to BioCLIP 2</a></h3>
+<p>BioCLIP 2 improved species naming while losing accuracy on whether an animal was alive or dead. I measured where that loss appears inside the model.</p>
+<p class="project-result"><span>Alive/dead balanced accuracy on held-out species, CLIP → BioCLIP 2</span><strong>92.1% → 85.7%</strong></p>
+<div class="project-links">
+<a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">Slides <span aria-hidden="true">↗</span></a>
+</div>
+</article>
+
+          <article class="project">
+<p class="project-kind">November 18, 2026</p>
+<h3><a href="{{ site.baseurl }}/frontier-model-weight-edits/">Wildlife model weight edits</a></h3>
+<p>I tested whether frontier models could improve a vision model by directly editing its weights, without a training run. Published four models, code and evaluation results.</p>
+<p class="project-result"><span>Camera-trap balanced accuracy</span><strong>64% → 82%</strong></p>
+<div class="project-links">
+<a href="{{ site.baseurl }}/frontier-model-weight-edits/">Study <span aria-hidden="true">↗</span></a>
+<a href="https://github.com/andrewxhill/frontier-model-weight-edits">Code <span aria-hidden="true">↗</span></a>
+</div>
+</article>
+
+          <article class="project">
+  <p class="project-kind">November 9, 2026</p>
+  <h3><a href="{{ site.baseurl }}/blog/2026/11/09/the-asymmetric-distribution-of-ai-in-conservation/">The asymmetric distribution of AI in conservation</a></h3>
+  <p>What conservation teams need to use general-purpose AI for research.</p>
+  <p class="project-result"><span>Research question</span><strong class="workflow">Can agents run studies that conservation teams can trust?</strong></p>
+  <div class="project-links"><a href="{{ site.baseurl }}/blog/2026/11/09/the-asymmetric-distribution-of-ai-in-conservation/">Read the post</a></div>
+</article>
+        </div>
+      </section>
+
+      <section class="work-section selected-work-section" id="work" aria-labelledby="work-heading">
         <div class="section-heading">
           <h2 id="work-heading">Selected work</h2>
         </div>
         <div class="project-grid">
-          <article class="project project-featured">
-            <p class="project-kind">Multimodal AI + biodiversity</p>
-            <h3><a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">How models reason about biodiversity</a></h3>
-            <p>I tested how multimodal models use coordinates and satellite photos to answer species-range questions. I traced errors inside Qwen, edited its weights, and trained a small model from scratch on satellite data.</p>
-            <p class="project-result"><span>Benchmark audit</span><strong class="workflow">A rule that says Yes on land nearly matched Fable on a published range benchmark: 78.1% versus 82.0%.</strong></p>
+          <article class="project">
+            <p class="project-kind">Genomics · 2006–2009</p>
+            <h3><a href="https://pubmed.ncbi.nlm.nih.gov/19022400/">H5N1 informatics</a></h3>
+            <p>I assembled 676 H5N1 genomes from public databases and traced how drug resistance evolved. Most resistance arose through independent mutations.</p>
             <div class="project-links">
-              <a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">Read the study <span aria-hidden="true">↗</span></a>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/19022400/">Paper</a>
+              <a href="https://news.osu.edu/study--excessive-use-of-antiviral-drugs-could-aid-deadly-flu/">University coverage</a>
             </div>
           </article>
 
           <article class="project">
-            <p class="project-kind">Computer vision</p>
-            <h3><a href="{{ site.baseurl }}/frontier-model-weight-edits/">Wildlife model weight edits</a></h3>
-            <p>I tested whether frontier models could improve a vision model by directly editing its weights, without a training run. Published four models, code and evaluation results.</p>
-            <p class="project-result"><span>Camera-trap balanced accuracy</span><strong>64% → 82%</strong></p>
+            <p class="project-kind">Biodiversity informatics</p>
+            <h3><a href="https://github.com/MapofLife/MOL">Map of Life</a></h3>
+            <p>I designed the first architecture and led the build of Map of Life during my PhD. It brings species records and range maps together in one global map.</p>
             <div class="project-links">
-              <a href="{{ site.baseurl }}/frontier-model-weight-edits/">Study <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/andrewxhill/frontier-model-weight-edits">Code <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/MapofLife/MOL">Original code</a>
+              <a href="https://mol.org/">Map of Life</a>
             </div>
           </article>
 
           <article class="project">
-            <p class="project-kind">Model analysis</p>
-            <h3><a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">From CLIP to BioCLIP 2</a></h3>
-            <p>BioCLIP 2 improved species naming while losing accuracy on whether an animal was alive or dead. I measured where that loss appears inside the model.</p>
-            <p class="project-result"><span>Alive/dead balanced accuracy on held-out species, CLIP → BioCLIP 2</span><strong>92.1% → 85.7%</strong></p>
+            <p class="project-kind">Geospatial visualization</p>
+            <h3><a href="https://github.com/CartoDB/torque">Torque</a></h3>
+            <p>I built Torque with the CartoDB team, an open source library for animating large time-series datasets on web maps.</p>
             <div class="project-links">
-              <a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">Slides <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/CartoDB/torque">Code</a>
             </div>
           </article>
 
-        </div>
-        <div class="evaluation-tools">
-          <h3>Evaluation tools</h3>
-          <ul>
-            <li><a href="https://github.com/recallnet/llm-tournament-benchmark">Beam</a>: pairwise LLM evaluation across 45 scenarios.</li>
-            <li><a href="https://github.com/recallnet/air-coding-arena">Air Coding Arena</a>: coding-agent rankings based on merged pull requests.</li>
-          </ul>
+          <article class="project">
+            <p class="project-kind">Distributed data</p>
+            <h3><a href="https://github.com/textileio/papers/blob/master/whitepaper/draft.md">Threads protocol</a></h3>
+            <p>I co-authored the Threads protocol paper and helped build Textile&#x27;s tools for keeping user-owned data in sync across applications.</p>
+            <div class="project-links">
+              <a href="https://github.com/textileio/papers/blob/master/whitepaper/draft.md">Protocol paper</a>
+              <a href="https://github.com/textileio/go-threads">Implementation</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <p class="project-kind">AI evaluation</p>
+            <h3><a href="https://blog.recall.network/model-arena-gpt-5-predictions-v-reality">Model Arena</a></h3>
+            <p>I ran public evaluations of frontier models and co-wrote the studies. One compared people&#x27;s predictions about GPT-5 with its measured performance.</p>
+            <div class="project-links">
+              <a href="https://blog.recall.network/model-arena-gpt-5-predictions-v-reality">GPT-5 study</a>
+              <a href="https://github.com/recallnet/llm-tournament-benchmark">Related project: Beam code</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <p class="project-kind">Coding agents</p>
+            <h3><a href="https://github.com/recallnet/air-coding-arena">Air Coding Arena</a></h3>
+            <p>I built Air Coding Arena to rank coding agents by the pull requests they get merged.</p>
+            <div class="project-links">
+              <a href="https://github.com/recallnet/air-coding-arena">Code</a>
+            </div>
+          </article>
         </div>
       </section>
 
       <section class="resume-section" id="resume" aria-labelledby="resume-heading">
         <div class="section-heading">
-          <h2 id="resume-heading">Résumé</h2>
+          <h2 id="resume-heading">Full résumé</h2>
           <a class="pdf-link" href="{{ site.baseurl }}/resume.pdf">Download PDF <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="resume">
-          {% include portfolio-resume.html %}
-        </div>
+        <details class="resume-details" id="resume-details">
+          <summary>Read the full résumé</summary>
+          <div class="resume">
+            {% include portfolio-resume.html %}
+          </div>
+        </details>
       </section>
 
       <section class="writing-section" id="writing" aria-labelledby="writing-heading">
@@ -158,5 +239,12 @@ permalink: /portfolio/
 
     <footer class="site-footer">Andrew Hill · Bay Area, CA</footer>
   </div>
+  <script>
+    const resumeDetails = document.getElementById('resume-details');
+    const openResume = () => { resumeDetails.open = true; };
+    document.querySelectorAll('a[href="#resume"]').forEach(link => link.addEventListener('click', openResume));
+    window.addEventListener('hashchange', () => { if (location.hash === '#resume') openResume(); });
+    if (location.hash === '#resume') openResume();
+  </script>
 </body>
 </html>

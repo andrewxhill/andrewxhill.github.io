@@ -58,9 +58,14 @@ h1, h2, h3, h4 { line-height: 1.2; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 28px; }
 .section-heading h2, .contact-section h2 { font-family: Georgia, "Times New Roman", serif; font-size: 32px; font-weight: 400; margin-bottom: 0; letter-spacing: -.6px; }
 .work-section { padding-bottom: 76px; }
+.career-section { padding-bottom: 40px; }
+.career-section .section-heading { margin-bottom: 10px; }
+.career-date { color: var(--muted); font-size: 14px; }
+.career-context { color: var(--muted); font-size: 16px; margin-bottom: 20px; }
+.research-section, .selected-work-section { padding-top: 48px; border-top: 1px solid var(--line); }
+.research-section .section-heading > a { font-size: 14px; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .project { display: flex; flex-direction: column; padding: 30px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
-.project-featured { grid-column: 1 / -1; }
 .project-kind { color: var(--muted); font-size: 12px; font-weight: 650; letter-spacing: .8px; text-transform: uppercase; margin-bottom: 14px; }
 .project h3 { font-size: 25px; font-weight: 600; margin-bottom: 16px; letter-spacing: -.5px; }
 .project h3 a { color: var(--ink); text-decoration: none; }
@@ -73,11 +78,10 @@ h1, h2, h3, h4 { line-height: 1.2; }
 .project-links { display: flex; flex-wrap: wrap; gap: 10px 24px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 14px; font-weight: 550; }
 .project-links a { text-decoration: none; }
 .project-links a:hover { text-decoration: underline; }
-.evaluation-tools { margin-top: 30px; font-size: 16px; }
-.evaluation-tools h3 { font-size: 18px; margin-bottom: 12px; }
-.evaluation-tools ul { padding-left: 21px; color: var(--muted); }
-.evaluation-tools li { margin-bottom: 8px; }
+.selected-work-section .project-links { margin-top: auto; }
 .resume-section { border-top: 1px solid var(--line); padding: 48px 0 64px; }
+.resume-details summary { cursor: pointer; color: var(--accent); font-size: 16px; font-weight: 550; }
+.resume-details[open] > .resume { margin-top: 28px; }
 .pdf-link { font-size: 14px; }
 .resume { font-size: 16px; line-height: 1.75; }
 .resume-header { padding-bottom: 20px; border-bottom: 2px solid var(--accent); margin-bottom: 26px; }
