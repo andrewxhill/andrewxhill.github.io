@@ -2,6 +2,9 @@
 layout: null
 title: "Portfolio"
 permalink: /portfolio/
+redirect_from:
+  - /about/
+  - /about.html
 ---
 <!doctype html>
 <html lang="en">
@@ -28,7 +31,6 @@ permalink: /portfolio/
         <a href="#research">Recent work</a>
         <a href="#work">Past work</a>
         <a href="#writing">Writing</a>
-        <a href="{{ site.baseurl }}/about/">About</a>
       </nav>
     </header>
 
@@ -197,7 +199,7 @@ permalink: /portfolio/
             <p class="team-archive"><a href="https://github.com/textileio/team-writing-index/">Textile team writing archive</a><span>Writing by me and colleagues across Set, Textile, Tableland, Basin and Recall.</span></p>
           </div>
           <div>
-            <h3>Interviews and press</h3>
+            <h3 id="press">Interviews and press</h3>
             <ul class="coverage-list">
               <li>
                 <a href="https://podcasts.apple.com/ae/podcast/how-ai-agents-will-change-the-future-of-work-andrew-hill/id1713227258?i=1000723908574">How AI Agents Will Change the Future of Work</a>
@@ -220,7 +222,51 @@ permalink: /portfolio/
                 <span>WIRED · 2013 · NYC mapping work</span>
               </li>
             </ul>
-            <p><a href="{{ site.baseurl }}/about/#press">More press coverage</a></p>
+            <details class="press-archive">
+              <summary>More press coverage</summary>
+              <ul class="coverage-list">
+                <li>
+                  <a href="https://decrypt.co/328500">What to expect from GPT-5</a>
+                  <span>Decrypt</span>
+                </li>
+                <li>
+                  <a href="https://www.koreaittimes.com/news/articleView.html?idxno=143609">How Recall’s AgentRank builds trust in AI agents</a>
+                  <span>Korea IT Times</span>
+                </li>
+                <li>
+                  <a href="https://www.coindesk.com/business/2023/04/20/coinfund-leads-8m-round-for-decentralized-database-firm-tableland">Tableland’s database infrastructure</a>
+                  <span>CoinDesk</span>
+                </li>
+                <li>
+                  <a href="http://www.fastcodesign.com/3039535/gorgeous-visualization-shows-americas-rivers-in-a-new-light">Visualization Turns America's Rivers Into A Gorgeous Rainbow</a>
+                  <span>FastCoDesign</span>
+                </li>
+                <li>
+                  <a href="http://www.theatlanticcities.com/technology/2013/08/visual-proof-geographic-data-really-should-be-free/6529/">Visual Proof That Geographic Data Really Should Be Free</a>
+                  <span>The Atlantic Cities</span>
+                </li>
+                <li>
+                  <a href="http://www.fastcoexist.com/3023269/watch-this-fascinating-animation-of-chicagos-egalitarian-snow-plows">Watch This Fascinating Animation Of Chicago’s Egalitarian Snow Plows</a>
+                  <span>FastCoExist</span>
+                </li>
+                <li>
+                  <a href="http://brokelyn.com/new-project-takes-boring-tax-data-and-turns-it-into-cool-maps-about-nyc/">New project takes boring tax data and turns it into cool maps about NYC</a>
+                  <span>Brokelyn</span>
+                </li>
+                <li>
+                  <a href="http://www.wnyc.org/story/306427-yes-manhattanhenge-also-park-slopehenge/">Yes, Manhattanhenge. But also Park Slopehenge</a>
+                  <span>WNYC</span>
+                </li>
+                <li>
+                  <a href="http://gizmodo.com/see-nyc-from-a-new-angle-with-these-awesomely-nerdy-map-1093545954">See NYC From a New Angle With These Awesomely Nerdy Maps</a>
+                  <span>Gizmodo</span>
+                </li>
+                <li>
+                  <a href="http://gothamist.com/2013/08/10/geek_out_with_awesome_digital_maps.php">Geek Out With Awesome Digital Maps Created From NYC Tax Data</a>
+                  <span>Gothamist</span>
+                </li>
+              </ul>
+            </details>
           </div>
         </div>
       </section>
