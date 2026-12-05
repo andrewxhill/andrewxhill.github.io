@@ -9,10 +9,10 @@ permalink: /portfolio/
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Andrew Hill | Portfolio</title>
-  <meta name="description" content="I'm a researcher and builder working at the intersection of AI and data.">
+  <meta name="description" content="Scientist and technical founder building research teams, data systems and AI for scientific and earth data.">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   <meta property="og:title" content="Andrew Hill | Portfolio">
-  <meta property="og:description" content="I'm a researcher and builder working at the intersection of AI and data.">
+  <meta property="og:description" content="Scientist and technical founder building research teams, data systems and AI for scientific and earth data.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <link rel="stylesheet" href="{{ site.baseurl }}/css/portfolio.css">
@@ -25,8 +25,8 @@ permalink: /portfolio/
       <nav aria-label="Main navigation">
         <a href="{{ site.baseurl }}/">Blog</a>
         <a class="role-link" href="#experience">Recall Labs</a>
-        <a href="#research">Research</a>
-        <a href="#work">Work</a>
+        <a href="#research">Recent work</a>
+        <a href="#work">Past work</a>
         <a href="#writing">Writing</a>
         <a href="{{ site.baseurl }}/about/">About</a>
       </nav>
@@ -36,8 +36,9 @@ permalink: /portfolio/
       <div class="profile-overview">
         <section class="intro" aria-labelledby="intro-heading">
           <h1 id="intro-heading">Andrew Hill</h1>
-          <p class="pitch">I'm a researcher and builder working at the intersection of AI and data. My PhD at the University of Colorado focused on biodiversity informatics, and I taught at NYU's Interactive Telecommunications Program. I was Chief Science Officer at CartoDB, then co-founder and CEO of Recall Labs (previously Textile) for ten years.</p>
+          <p class="pitch">I'm a scientist and technical founder who builds data systems and leads research and product teams. I was Chief Science Officer at CartoDB, then co-founder and CEO of Recall Labs, previously Set and Textile, for ten years.</p>
           <p class="current-focus">Now I work on one problem: getting AI to do real work on scientific and earth data.</p>
+          <p class="credentials">PhD, University of Colorado · Biodiversity informatics<br>NYU ITP instructor · <a href="https://scholar.google.com/citations?user=UqUvFCUAAAAJ">14 peer-reviewed papers · 6,000+ citations</a></p>
           <div class="intro-links">
             <a class="button" href="mailto:andrewxhill@gmail.com">Email</a>
             <a id="resume" href="{{ site.baseurl }}/resume.pdf">Résumé (PDF)</a>
@@ -49,26 +50,28 @@ permalink: /portfolio/
           <div class="section-heading">
             <h2 id="experience-heading">Co-founder and CEO, Recall Labs</h2>
           </div>
-          <p class="career-context"><span class="career-date">Nov 2016 – Nov 2026</span> · Previously Textile</p>
+          <p class="career-context"><span class="career-date">Nov 2016 – Nov 2026</span> · Previously Set and Textile</p>
           <div class="career-copy">
             {% include portfolio-ceo.html %}
           </div>
+          <p class="career-evidence"><a href="https://github.com/recallnet/electric-pelican">AI evaluation and routing code</a></p>
         </section>
 
       </div>
 
       <section aria-labelledby="research-heading" class="work-section research-section" id="research">
         <div class="section-heading">
-          <h2 id="research-heading">Current research</h2>
+          <h2 id="research-heading">Recent work</h2>
           <a href="{{ site.baseurl }}/">All posts</a>
         </div>
+        <p class="section-intro">I build and test models for ecological work, studying what they learn, how they use it, and what changes with specialization.</p>
         <div class="entry-list">
           <article class="project">
             <p class="project-kind">December 3, 2026</p>
             <div class="project-summary">
               <h3><a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">How models reason about biodiversity</a></h3>
-              <p>I'm studying how to build ecological expertise into multimodal models, and how to tell whether it is really there.</p>
-              <p class="project-result"><span>Finding</span> <strong>Showed how a published species-range benchmark can overstate ecological skill by rewarding geographic shortcuts.</strong></p>
+              <p>I tested whether multimodal models know where species live, then traced their errors and trained a model from satellite data.</p>
+              <p class="project-result"><span>Benchmark audit</span> <strong>A rule that only checks for land nearly matched the best model I tested on a published benchmark: 78.1% versus 82.0%.</strong></p>
               <div class="project-links">
                 <a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">Study</a>
               </div>
@@ -78,10 +81,11 @@ permalink: /portfolio/
             <p class="project-kind">November 19, 2026</p>
             <div class="project-summary">
               <h3><a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">From CLIP to BioCLIP 2</a></h3>
-              <p>I traced how biology specialization changes a vision model's capabilities, and where those changes appear inside the network.</p>
-              <p class="project-result"><span>Finding</span> <strong>Species naming accuracy doubled while the model got worse at distinguishing live animals from dead ones.</strong></p>
+              <p>Biology training doubled species naming while making alive/dead recognition worse. I traced the loss inside the network and recovered recognition from the model's averaged image-patch features.</p>
+              <p class="project-result"><span>Recovered capability</span> <strong>89.6% balanced accuracy on held-out species, with species naming unchanged.</strong></p>
               <div class="project-links">
-                <a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">Slides</a>
+                <a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">Slides and methods</a>
+                <a href="{{ site.baseurl }}/from-clip-to-bioclip-2/notes.txt">Method notes</a>
               </div>
             </div>
           </article>
@@ -89,22 +93,11 @@ permalink: /portfolio/
             <p class="project-kind">November 18, 2026</p>
             <div class="project-summary">
               <h3><a href="{{ site.baseurl }}/frontier-model-weight-edits/">Wildlife model weight edits</a></h3>
-              <p>I improved a wildlife vision model through direct weight edits guided by frontier AI, without a training run.</p>
-              <p class="project-result"><span>Camera-trap balanced accuracy</span> <strong>64% → 82%</strong></p>
+              <p>I used frontier AI to edit an open vision model's weights, routing animal information from its image encoder into its answers.</p>
+              <p class="project-result"><span>Held-out evaluation</span> <strong>98.3% balanced accuracy on Galápagos mockingbirds versus brown noddies, tested outside the locations used for fitting.</strong></p>
               <div class="project-links">
                 <a href="{{ site.baseurl }}/frontier-model-weight-edits/">Study</a>
                 <a href="https://github.com/andrewxhill/frontier-model-weight-edits">Code</a>
-              </div>
-            </div>
-          </article>
-          <article class="project">
-            <p class="project-kind">November 9, 2026</p>
-            <div class="project-summary">
-              <h3><a href="{{ site.baseurl }}/blog/2026/11/09/the-asymmetric-distribution-of-ai-in-conservation/">The asymmetric distribution of AI in conservation</a></h3>
-              <p>I'm working on ways to evaluate AI for conservation, where a convincing analysis can still answer the wrong question.</p>
-              <p class="project-result"><span>Research question</span> <strong>Can agents run studies that conservation teams can trust?</strong></p>
-              <div class="project-links">
-                <a href="{{ site.baseurl }}/blog/2026/11/09/the-asymmetric-distribution-of-ai-in-conservation/">Post</a>
               </div>
             </div>
           </article>
@@ -113,73 +106,65 @@ permalink: /portfolio/
 
       <section aria-labelledby="work-heading" class="work-section selected-work-section" id="work">
         <div class="section-heading">
-          <h2 id="work-heading">Selected work</h2>
+          <h2 id="work-heading">Past work</h2>
         </div>
-        <div class="entry-list">
-          <article class="project">
-            <p class="project-kind">Genomics</p>
-            <div class="project-summary">
-              <h3><a href="https://pubmed.ncbi.nlm.nih.gov/19022400/">H5N1 informatics</a></h3>
-              <p>I traced the evolution and spread of drug-resistant H5N1 through genomic and geographic analysis.</p>
-              <div class="project-links">
-                <a href="https://pubmed.ncbi.nlm.nih.gov/19022400/">Paper</a>
-                <a href="https://news.osu.edu/study--excessive-use-of-antiviral-drugs-could-aid-deadly-flu/">University coverage</a>
+        <div class="past-group">
+          <h3 class="group-heading">Scientific data systems</h3>
+          <div class="entry-list">
+            <article class="project">
+              <div class="project-summary">
+                <h4><a href="https://github.com/MapofLife/MOL">Map of Life</a></h4>
+                <p>I designed the original architecture and led the first Map of Life build, bringing species records and ranges into a global biodiversity map.</p>
+                <div class="project-links">
+                  <a href="https://github.com/MapofLife/MOL">Original code</a>
+                  <a href="https://mol.org/">Live site</a>
+                </div>
               </div>
-            </div>
-          </article>
-          <article class="project">
-            <p class="project-kind">Biodiversity informatics</p>
-            <div class="project-summary">
-              <h3><a href="https://github.com/MapofLife/MOL">Map of Life</a></h3>
-              <p>I designed the original architecture and led development of Map of Life, the global biodiversity mapping platform.</p>
-              <div class="project-links">
-                <a href="https://github.com/MapofLife/MOL">Original code</a>
-                <a href="https://mol.org/">Live site</a>
+            </article>
+            <article class="project">
+              <div class="project-summary">
+                <h4><a href="https://pubmed.ncbi.nlm.nih.gov/19022400/">H5N1 informatics</a></h4>
+                <p>I used genomics and geographic data to trace how drug-resistant H5N1 evolved and spread.</p>
+                <div class="project-links">
+                  <a href="https://pubmed.ncbi.nlm.nih.gov/19022400/">Paper</a>
+                  <a href="https://news.osu.edu/study--excessive-use-of-antiviral-drugs-could-aid-deadly-flu/">University coverage</a>
+                </div>
               </div>
-            </div>
-          </article>
-          <article class="project">
-            <p class="project-kind">Geospatial visualization</p>
-            <div class="project-summary">
-              <h3><a href="https://github.com/CartoDB/torque">Torque</a></h3>
-              <p>I pioneered time-series mapping on the web with Torque.</p>
-              <div class="project-links">
-                <a href="https://github.com/CartoDB/torque">Code</a>
+            </article>
+            <article class="project">
+              <div class="project-summary">
+                <h4><a href="https://github.com/CartoDB/torque">Torque and CARTO's Data Observatory</a></h4>
+                <p>As Chief Science Officer, I led the research behind Torque's time-series maps and the Data Observatory's geospatial data tools.</p>
+                <div class="project-links">
+                  <a href="https://github.com/CartoDB/torque">Torque code</a>
+                  <a href="https://github.com/CartoDB/observatory-extension">Data Observatory code</a>
+                </div>
               </div>
-            </div>
-          </article>
-          <article class="project">
-            <p class="project-kind">Distributed data</p>
-            <div class="project-summary">
-              <h3><a href="https://github.com/textileio/papers/blob/master/whitepaper/draft.md">Threads protocol</a></h3>
-              <p>I co-developed Threads at Textile, a protocol for user-controlled data that stays in sync across applications.</p>
-              <div class="project-links">
-                <a href="https://github.com/textileio/papers/blob/master/whitepaper/draft.md">Protocol paper</a>
-                <a href="https://github.com/textileio/go-threads">Implementation</a>
+            </article>
+          </div>
+        </div>
+        <div class="past-group">
+          <h3 class="group-heading">Developer platforms and AI tools</h3>
+          <div class="entry-list">
+            <article class="project">
+              <div class="project-summary">
+                <h4><a href="https://github.com/textileio/papers/blob/master/whitepaper/draft.md">Threads protocol</a></h4>
+                <p>I co-developed Threads at Textile, a protocol and database for user-owned data that stays in sync across applications.</p>
+                <div class="project-links">
+                  <a href="https://github.com/textileio/papers/blob/master/whitepaper/draft.md">Protocol paper</a>
+                  <a href="https://github.com/textileio/go-threads">Implementation</a>
+                </div>
               </div>
+            </article>
+          </div>
+          <div class="supporting-work">
+            <p>Other AI projects</p>
+            <div class="project-links">
+              <a href="https://blog.recall.network/model-arena-gpt-5-predictions-v-reality">Model Arena study</a>
+              <a href="https://github.com/recallnet/llm-tournament-benchmark">Beam benchmark</a>
+              <a href="https://github.com/recallnet/air-coding-arena">Air Coding Arena rankings</a>
             </div>
-          </article>
-          <article class="project">
-            <p class="project-kind">AI evaluation</p>
-            <div class="project-summary">
-              <h3><a href="https://blog.recall.network/model-arena-gpt-5-predictions-v-reality">Model Arena</a></h3>
-              <p>I led public evaluations of frontier AI models, testing their capabilities and how well people could predict their performance.</p>
-              <div class="project-links">
-                <a href="https://blog.recall.network/model-arena-gpt-5-predictions-v-reality">GPT-5 study</a>
-                <a href="https://github.com/recallnet/llm-tournament-benchmark">Related project: Beam code</a>
-              </div>
-            </div>
-          </article>
-          <article class="project">
-            <p class="project-kind">Coding agents</p>
-            <div class="project-summary">
-              <h3><a href="https://github.com/recallnet/air-coding-arena">Air Coding Arena</a></h3>
-              <p>I built Air Coding Arena to rank coding agents by the pull requests they get merged.</p>
-              <div class="project-links">
-                <a href="https://github.com/recallnet/air-coding-arena">Code</a>
-              </div>
-            </div>
-          </article>
+          </div>
         </div>
       </section>
 
@@ -191,6 +176,10 @@ permalink: /portfolio/
           <div>
             <h3>Writing</h3>
             <ul class="coverage-list">
+              <li>
+                <a href="{{ site.baseurl }}/blog/2026/11/09/the-asymmetric-distribution-of-ai-in-conservation/">The asymmetric distribution of AI in conservation</a>
+                <span>2026 · Essay</span>
+              </li>
               <li>
                 <a href="https://medium.com/textileio/the-5-steps-to-end-to-end-encrypted-photo-storage-and-sharing-45ad4aad6b14">The 5 steps to end-to-end encrypted photo storage and sharing</a>
                 <span>Textile · 2018 · Co-authored with Carson Farmer and Sander Pick</span>
