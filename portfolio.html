@@ -21,8 +21,9 @@ permalink: /portfolio/
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page-shell">
     <header class="site-header">
-      <a class="wordmark" href="{{ site.baseurl }}/portfolio/">Andrew Hill</a>
+      <a class="wordmark" href="{{ site.baseurl }}/">Andrew Hill</a>
       <nav aria-label="Main navigation">
+        <a href="{{ site.baseurl }}/">Blog</a>
         <a href="#experience">Recall Labs</a>
         <a href="#research">Current research</a>
         <a href="#work">Selected work</a>
@@ -62,8 +63,8 @@ permalink: /portfolio/
           <article class="project">
 <p class="project-kind">December 3, 2026</p>
 <h3><a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">How models reason about biodiversity</a></h3>
-<p>I tested how multimodal models use coordinates and satellite photos to answer species-range questions. I traced errors inside Qwen, edited its weights, and trained a small model from scratch on satellite data.</p>
-<p class="project-result"><span>Benchmark audit</span><strong class="workflow">A rule that says Yes on land nearly matched Fable on a published range benchmark: 78.1% versus 82.0%.</strong></p>
+<p>I'm studying how to build ecological expertise into multimodal models, and how to tell whether it is really there.</p>
+<p class="project-result"><span>Finding</span><strong class="workflow">Showed how a published species-range benchmark can overstate ecological skill by rewarding geographic shortcuts.</strong></p>
 <div class="project-links">
 <a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">Read the study <span aria-hidden="true">↗</span></a>
 </div>
@@ -72,8 +73,8 @@ permalink: /portfolio/
           <article class="project">
 <p class="project-kind">November 19, 2026</p>
 <h3><a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">From CLIP to BioCLIP 2</a></h3>
-<p>BioCLIP 2 improved species naming while losing accuracy on whether an animal was alive or dead. I measured where that loss appears inside the model.</p>
-<p class="project-result"><span>Alive/dead balanced accuracy on held-out species, CLIP → BioCLIP 2</span><strong>92.1% → 85.7%</strong></p>
+<p>I traced how biology specialization changes a vision model's capabilities, and where those changes appear inside the network.</p>
+<p class="project-result"><span>Finding</span><strong class="workflow">Species naming accuracy doubled while the model got worse at distinguishing live animals from dead ones.</strong></p>
 <div class="project-links">
 <a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">Slides <span aria-hidden="true">↗</span></a>
 </div>
@@ -82,7 +83,7 @@ permalink: /portfolio/
           <article class="project">
 <p class="project-kind">November 18, 2026</p>
 <h3><a href="{{ site.baseurl }}/frontier-model-weight-edits/">Wildlife model weight edits</a></h3>
-<p>I tested whether frontier models could improve a vision model by directly editing its weights, without a training run. Published four models, code and evaluation results.</p>
+<p>I improved a wildlife vision model through direct weight edits guided by frontier AI, without a training run.</p>
 <p class="project-result"><span>Camera-trap balanced accuracy</span><strong>64% → 82%</strong></p>
 <div class="project-links">
 <a href="{{ site.baseurl }}/frontier-model-weight-edits/">Study <span aria-hidden="true">↗</span></a>
@@ -93,7 +94,7 @@ permalink: /portfolio/
           <article class="project">
   <p class="project-kind">November 9, 2026</p>
   <h3><a href="{{ site.baseurl }}/blog/2026/11/09/the-asymmetric-distribution-of-ai-in-conservation/">The asymmetric distribution of AI in conservation</a></h3>
-  <p>What conservation teams need to use general-purpose AI for research.</p>
+  <p>I'm working on ways to evaluate AI for conservation, where a convincing analysis can still answer the wrong question.</p>
   <p class="project-result"><span>Research question</span><strong class="workflow">Can agents run studies that conservation teams can trust?</strong></p>
   <div class="project-links"><a href="{{ site.baseurl }}/blog/2026/11/09/the-asymmetric-distribution-of-ai-in-conservation/">Read the post</a></div>
 </article>
@@ -106,9 +107,9 @@ permalink: /portfolio/
         </div>
         <div class="project-grid">
           <article class="project">
-            <p class="project-kind">Genomics · 2006–2009</p>
+            <p class="project-kind">Genomics</p>
             <h3><a href="https://pubmed.ncbi.nlm.nih.gov/19022400/">H5N1 informatics</a></h3>
-            <p>I assembled 676 H5N1 genomes from public databases and traced how drug resistance evolved. Most resistance arose through independent mutations.</p>
+            <p>I traced the evolution and spread of drug-resistant H5N1 through genomic and geographic analysis.</p>
             <div class="project-links">
               <a href="https://pubmed.ncbi.nlm.nih.gov/19022400/">Paper</a>
               <a href="https://news.osu.edu/study--excessive-use-of-antiviral-drugs-could-aid-deadly-flu/">University coverage</a>
@@ -118,7 +119,7 @@ permalink: /portfolio/
           <article class="project">
             <p class="project-kind">Biodiversity informatics</p>
             <h3><a href="https://github.com/MapofLife/MOL">Map of Life</a></h3>
-            <p>I designed the first architecture and led the build of Map of Life during my PhD. It brings species records and range maps together in one global map.</p>
+            <p>I designed the original architecture and led development of Map of Life, the global biodiversity mapping platform.</p>
             <div class="project-links">
               <a href="https://github.com/MapofLife/MOL">Original code</a>
               <a href="https://mol.org/">Map of Life</a>
@@ -128,7 +129,7 @@ permalink: /portfolio/
           <article class="project">
             <p class="project-kind">Geospatial visualization</p>
             <h3><a href="https://github.com/CartoDB/torque">Torque</a></h3>
-            <p>I built Torque with the CartoDB team, an open source library for animating large time-series datasets on web maps.</p>
+            <p>I pioneered time-series mapping on the web with Torque.</p>
             <div class="project-links">
               <a href="https://github.com/CartoDB/torque">Code</a>
             </div>
@@ -137,7 +138,7 @@ permalink: /portfolio/
           <article class="project">
             <p class="project-kind">Distributed data</p>
             <h3><a href="https://github.com/textileio/papers/blob/master/whitepaper/draft.md">Threads protocol</a></h3>
-            <p>I co-authored the Threads protocol paper and helped build Textile&#x27;s tools for keeping user-owned data in sync across applications.</p>
+            <p>I co-developed Threads at Textile, a protocol for user-controlled data that stays in sync across applications.</p>
             <div class="project-links">
               <a href="https://github.com/textileio/papers/blob/master/whitepaper/draft.md">Protocol paper</a>
               <a href="https://github.com/textileio/go-threads">Implementation</a>
@@ -147,7 +148,7 @@ permalink: /portfolio/
           <article class="project">
             <p class="project-kind">AI evaluation</p>
             <h3><a href="https://blog.recall.network/model-arena-gpt-5-predictions-v-reality">Model Arena</a></h3>
-            <p>I ran public evaluations of frontier models and co-wrote the studies. One compared people&#x27;s predictions about GPT-5 with its measured performance.</p>
+            <p>I led public evaluations of frontier AI models, testing their capabilities and how well people could predict their performance.</p>
             <div class="project-links">
               <a href="https://blog.recall.network/model-arena-gpt-5-predictions-v-reality">GPT-5 study</a>
               <a href="https://github.com/recallnet/llm-tournament-benchmark">Related project: Beam code</a>
