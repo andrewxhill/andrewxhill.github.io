@@ -211,7 +211,7 @@ footer{border-top:1px solid var(--grid);margin-top:var(--section);padding:28px m
 <h2>How well it works</h2>
 <p>About those 5,000 iNaturalist photos: all were posted after BioCLIP 2.5's training photos were collected, and none was used to train MolmoBio or choose its design before I scored it. Molmo3 as released named the exact species on 315 of them (6.3%). MolmoBio makes two answers: the one name it picks from BioCLIP 2.5's ten best guesses, and its written reply. I scored the picked name once, after I'd stopped changing the design: right on 4,047 (80.9%), against 3,955 (79.1%) for BioCLIP 2.5 as released.</p>
 <p>On camera traps the gap is bigger. On 673 frames from <a href="https://lila.science/datasets/caltech-camera-traps">Caltech Camera Traps</a>, a public set from the southwestern US, also never used while building, BioCLIP 2.5 as released, with its standard preparation, named 313 (46.5%). With MolmoBio's squashed frame and close-up it named 450, and MolmoBio's picked name got 480 (71.3%).</p>
-<p>The written reply names the exact species on 4,064 (81.3%). That took one change after a first scoring: on 1,159 of the photos, mostly plants and fungi, Molmo3 pointed at nothing, so no name reached it, and the reply got 22 of them right. I added a line with BioCLIP 2.5's name for the whole photo, and those photos went to 861. It's the only change I made after seeing test scores.</p>
+<p>The written reply names the exact species on 4,053 (81.1%). That took one change after a first scoring: on 1,159 of the photos, mostly plants and fungi, Molmo3 pointed at nothing, so no name reached it, and the reply got 22 of them right. I added a line with BioCLIP 2.5's name for the whole photo, and those photos went to 860. It's the only change I made after seeing test scores.</p>
 <p>Molmo3 as released names mostly birds and mammals, and little else. MolmoBio names most of the photos in nearly every group.</p>
 </section>
 <figure class="bleed">
@@ -268,7 +268,7 @@ footer{border-top:1px solid var(--grid);margin-top:var(--section);padding:28px m
 <section class="col">
 <h2>A Junior Naturalist is Born</h2>
 <p>The last thing I tried was giving MolmoBio a naturalist's job. I asked it to prepare a field naturalist's page about a photo, then took it through eleven rounds of the questions a naturalist works through: what's here and how many, age and sex, behaviour, what the species say about each other, the plants, the season, the range, and one detail that ties the scene together.</p>
-<p>The photo is a stem covered in yellow aphids, with something pale and mottled lying in among them. Most people would see bugs on a plant. MolmoBio named the aphids as oleander aphids (<em>Aphis nerii</em>, which it calls milkweed aphids) and the pale thing as a four-speckled hover fly (<em>Dioprosopa clavata</em>). Molmo3 on its own, given the same questions, called it a caterpillar. Then I asked MolmoBio whether anything here was eating anything else.</p>
+<p>The photo is a stem covered in yellow aphids, with something pale and mottled lying in among them. Most people would see bugs on a plant. MolmoBio named the aphids as oleander aphids (<em>Aphis nerii</em>, which it calls milkweed aphids) and the pale thing as a four-speckled hover fly (<em>Dioprosopa clavata</em>). Molmo3 on its own, given the same first questions, called it a caterpillar. Then I asked MolmoBio whether anything here was eating anything else.</p>
 </section>
 <figure class="naturalist">
 <a href="showcase/naturalist-2026-12-17b/aphids-larva.jpg"><img src="showcase/naturalist-2026-12-17b/aphids-larva.jpg" alt="A stem covered in yellow aphids, with one point on a pale mottled hoverfly larva lying among them" loading="lazy"></a>
@@ -277,10 +277,10 @@ footer{border-top:1px solid var(--grid);margin-top:var(--section);padding:28px m
 <section class="col">
 <blockquote class="exchange">
 <p class="q">Is anything here eating anything else? Point to the evidence.</p>
-<p class="a">I can see 1 piece of evidence for predation in the image. The Four-speckled Hover Fly (Dioprosopa clavata) appears to be eating the milkweed aphids. This is evident from its position on the plant stem and its interaction with the aphids, which are clustered on the same stem.</p>
+<p class="a">I can see 1 instance of something eating something else in this image. The Dioprosopa clavata (Four-speckled Hover Fly) is perched on a large cluster of aphids, which is clear evidence of predation. The hover fly is likely eating the aphids, as female hover flies are known to hunt aphids to feed their larvae.</p>
 </blockquote>
-<p>In the next round it explained that hoverflies prey on aphids, so the two being together "is not coincidental". Asked about the plant, it worked backwards from the insects: milkweed aphids live on milkweed, so the stem is probably milkweed.</p>
-<p>It also got wrong the one thing a naturalist would catch. It called the hoverfly an adult. The animal on the stem is a larva, and the larvae are the ones that eat aphids; adult hoverflies feed on nectar and pollen. It knew the names and how the two species relate, but not which stage of life it was looking at.</p>
+<p>In the next round it called the hoverfly "clearly a predator of the aphids", which is right, and said these aphids are common on milkweeds like the plant in the photo. Asked about the plant itself, it went wrong. It took BioCLIP 2.5's guess, balloonplant (<em>Gomphocarpus physocarpus</em>), a milkweed, though BioCLIP 2.5 was only 8% sure. Then it described the yellow aphids covering the stem as "likely the plant's flowers or seed pods", and said balloonplant is native to eastern North America. It comes from Africa.</p>
+<p>It also got wrong the one thing a naturalist would catch. It called the hoverfly an adult female, hunting aphids to feed her larvae. The animal on the stem is the larva itself, and the larvae are the ones that eat aphids; adult hoverflies feed on nectar and pollen. It knew the names and how the two species relate, but not which stage of life it was looking at.</p>
 </section>
 
 <section class="col">
