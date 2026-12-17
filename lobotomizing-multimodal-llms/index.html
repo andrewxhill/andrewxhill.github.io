@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lobotomizing Molmo3 so it can see through BioCLIP's eyes</title>
+<title>Grafting BioCLIP's eye onto Molmo3</title>
 <meta name="description" content="I've been interested in how we could turn an off-the-shelf LLM into a biodiversity expert. So I wired BioCLIP 2.5, a model that names species from photos, into Molmo3, a small open chat model. On 5,000 iNaturalist photos, Molmo3 named the exact species in 315. With BioCLIP 2.5 wired in, it named 4,047.">
 <meta name="author" content="Andrew Hill">
 <link rel="canonical" href="https://andrewxhill.com/lobotomizing-multimodal-llms/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="andrewxhill">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Lobotomizing Molmo3 so it can see through BioCLIP's eyes">
+<meta property="og:title" content="Grafting BioCLIP's eye onto Molmo3">
 <meta property="og:description" content="I've been interested in how we could turn an off-the-shelf LLM into a biodiversity expert. So I wired BioCLIP 2.5, a model that names species from photos, into Molmo3, a small open chat model. On 5,000 iNaturalist photos, Molmo3 named the exact species in 315. With BioCLIP 2.5 wired in, it named 4,047.">
 <meta property="og:url" content="https://andrewxhill.com/lobotomizing-multimodal-llms/">
 <meta property="og:image" content="https://andrewxhill.com/lobotomizing-multimodal-llms/molmobio-share.jpg">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="A photo of wildebeest and African wild dogs next to the same photo with MolmoBio's species labels.">
 <meta property="article:published_time" content="2026-12-17T00:00:00-08:00">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lobotomizing Molmo3 so it can see through BioCLIP's eyes">
+<meta name="twitter:title" content="Grafting BioCLIP's eye onto Molmo3">
 <meta name="twitter:description" content="I've been interested in how we could turn an off-the-shelf LLM into a biodiversity expert. So I wired BioCLIP 2.5, a model that names species from photos, into Molmo3, a small open chat model. On 5,000 iNaturalist photos, Molmo3 named the exact species in 315. With BioCLIP 2.5 wired in, it named 4,047.">
 <meta name="twitter:image" content="https://andrewxhill.com/lobotomizing-multimodal-llms/molmobio-share.jpg">
 <meta name="twitter:image:alt" content="A photo of wildebeest and African wild dogs next to the same photo with MolmoBio's species labels.">
@@ -120,7 +120,7 @@ footer{border-top:1px solid var(--grid);margin-top:var(--section);padding:28px m
 </head>
 <body>
 <header class="col">
-<h1>Lobotomizing Molmo3 so it can see through BioCLIP's eyes</h1>
+<h1>Grafting BioCLIP's eye onto Molmo3</h1>
 <p class="standfirst">I've been interested in how we could turn an off-the-shelf LLM into a biodiversity expert. So I wired BioCLIP 2.5, a model that names species from photos, into Molmo3, a small open chat model. On 5,000 iNaturalist photos, Molmo3 named the exact species in 315. With BioCLIP 2.5 wired in, it named 4,047.</p>
 </header>
 
@@ -137,10 +137,10 @@ footer{border-top:1px solid var(--grid);margin-top:var(--section);padding:28px m
 <p>I wanted to play with something closer to a new modality, to see if we could tickle the model's own weights and bring nature alive in its thinking. I started down that path tweaking Qwen, when it struck me that the "eye" in most of these models was one of their main weaknesses. So I had an idea: what if we give an open model two eyes, the generalist eye it already ships with and an expert eye for the natural world?</p>
 <p>It mostly works. I called the hybrid MolmoBio. I tested it on 5,000 photos from <a href="https://www.inaturalist.org">iNaturalist</a>, a site where people share wildlife sightings and others confirm the species. All were posted after BioCLIP 2.5's training photos were collected. MolmoBio named the exact species in 4,047 of them, a little ahead of BioCLIP 2.5 as released at 3,955. It can still talk about the photo too. Asked what's going on between the wildebeest and wild dogs above, it says the dogs "are likely hunting or stalking the blue wildebeest". Astra, one of the large frontier models, gave a similar answer.</p>
 <p>The idea comes out of multimodality in LLMs. There are a few ways to let an LLM understand more about the world than what's in your prompt. The Swiss Army knife is tool calling, where a model like <a href="https://qwen.ai">Qwen</a> calls a tool through a harness: Qwen running in <a href="https://code.claude.com/docs/en/overview">Claude Code</a> can run a command-line program and read what comes back. Another is modality, where the language parts of a model's architecture are interwoven with the vectors and activations, the internal numbers, of other kinds of models, most often image models. Most foundation models you use are multimodal.</p>
-<p>I suspect we don't know the full benefit of multimodality yet, and that the architectures to harness it are still early days. It's interesting to think of LLMs as creative partners, tutors and executors, yet when you look at biology it's clear they don't have a clue. Show them a picture of the natural world and they give you a grade schooler's description of it. That's troubling if we hope to have highly capable research partners in biodiversity, ecology and conservation, when they struggle with the basics of the world. If you ask a model to read a scientific paper alongside you, it's telling that it still can't really understand the scenes in that paper's photos. Anyway, I digress.</p>
+<p>I suspect we don't know the full benefit of multimodality yet, and that the architectures to harness it are still in their early days. It's interesting to think of LLMs as creative partners, tutors and executors, yet when you look at biology it's clear they don't have a clue. Show them a picture of the natural world and they give you a grade schooler's description of it. That's troubling if we hope to have highly capable research partners in biodiversity, ecology and conservation, when they struggle with the basics of the world. If you ask a model to read a scientific paper alongside you, it's telling that it still can't really understand the scenes in that paper's photos. Anyway, I digress.</p>
 <p>After some early rounds of experiments, I settled on a fun setup. <a href="https://allenai.org">Ai2</a> (the Allen Institute for AI) <a href="https://allenai.org/blog/molmo3">recently released Molmo3</a>, a small open chat model. Importantly for me, it's small, so I could do a lot of messing about on my own computer without huge racks of GPUs. And it's excellent at what's called <a href="https://allenai.org/blog/molmo3">pointing</a>. Ask a model that points "How many wheels are on that bike?" and it answers by dropping a point on each wheel, then counting its points. In <a href="https://allenai.org/papers/molmo3">Ai2's own tests</a> Molmo3 scored 86 out of 100 at pointing, against 64 and 59 for the two Qwen models its size. If I want to ask "How many wildebeest are at this watering hole?", strong pointing helps. So I started there: take the open Molmo3 and try to put a new eye in it.</p>
-<p>For the eye I chose <a href="https://huggingface.co/imageomics/bioclip-2.5-vith14">BioCLIP 2.5</a>, a leading model for naming species from photos. If it worked, my new two-eyed hybrid, MolmoBio, could take a photo, point at the plants and animals, cut out a close-up at each point for the expert eye to name, and use its generalist eye to tell you what they're doing. That's the wild dog photo above.</p>
-<p>I didn't have the budget or hardware for the bigger training runs that would have finished the lobotomy, like training Molmo3 to read BioCLIP 2.5's numbers the way it reads its own words for species. So I used a few tricks to drop BioCLIP 2.5's answers back into Molmo3's thinking as plain text after it points, one line per point.</p>
+<p>For the eye I chose <a href="https://huggingface.co/imageomics/bioclip-2.5-vith14">BioCLIP 2.5</a>, a leading model for naming species from photos. If it worked, my new two-eyed hybrid, MolmoBio, could take a photo, point at the plants and animals, cut out a close-up at each point for the expert eye to name, and use its generalist eye to tell you what they're doing. That's the wildebeest photo above.</p>
+<p>I didn't have the budget or hardware for the bigger training runs that would have finished the graft, like training Molmo3 to read BioCLIP 2.5's numbers the way it reads its own words for species. So I used a few tricks to drop BioCLIP 2.5's answers back into Molmo3's thinking as plain text after it points, one line per point.</p>
 </section>
 
 <section class="col">
@@ -289,7 +289,7 @@ footer{border-top:1px solid var(--grid);margin-top:var(--section);padding:28px m
 <p>I also pushed it to point at plants in busy photos. It got some success finding them, but the naming is then rough. That's a clear weakness, and an interesting direction to explore.</p>
 <p>Molmo3 is a 4-billion-parameter model built on <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507">Qwen3-4B</a>, so it's good, but it isn't a super genius, and that can be limiting in conversation.</p>
 <p>The large foundation models have a lot more of this built in. I asked Astra "How would you describe what is going on between these animals?" about the same photo, and it gave an answer much like MolmoBio's. What I got here is that answer from a small open model, and I learned a lot along the way about how each model works inside and how two of them can be wired together.</p>
-<p>What I'm interested in next is setting it loose on finding interesting co-occurrences, which species turn up together, and using it to point at every distinct species in a photo to find out what other data is sitting in existing open datasets. That leads to my current run. If I had the budget, I'd train the vision in first, so Molmo3 reads BioCLIP 2.5's numbers directly, the way it reads its own words, and finishes the lobotomy. Then I'd run this much faster. I don't, so I'm running the full iNaturalist pipeline with MolmoBio as it is, on my own computer: 100,000 recent photos, about 650 an hour. For each one it records every animal it points at, up to two plants, their outlines, the ten names with BioCLIP 2.5's confidence, and any second species. I'll post the results around Christmas.</p>
+<p>What I'm interested in next is setting it loose on finding interesting co-occurrences, which species turn up together, and using it to point at every distinct species in a photo to find out what other data is sitting in existing open datasets. That leads to my current run. If I had the budget, I'd train the vision in first, so Molmo3 reads BioCLIP 2.5's numbers directly, the way it reads its own words, and finishes the graft. Then I'd run this much faster. I don't, so I'm running the full iNaturalist pipeline with MolmoBio as it is, on my own computer: 100,000 recent photos, about 650 an hour. For each one it records every animal it points at, up to two plants, their outlines, the ten names with BioCLIP 2.5's confidence, and any second species. I'll post the results around Christmas.</p>
 </section>
 </main>
 

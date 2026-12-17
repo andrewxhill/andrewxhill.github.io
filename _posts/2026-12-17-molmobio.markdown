@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lobotomizing Molmo3 so it can see through BioCLIP's eyes"
+title: "Grafting BioCLIP's eye onto Molmo3"
 date: 2026-12-17
 author: "Andrew Hill"
 category: blog
