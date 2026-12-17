@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Grafting BioCLIP's eye onto Molmo3"
+title: "Grafting BioCLIP onto Molmo3 to teach an LLM to see biodiversity"
 date: 2026-12-17
 author: "Andrew Hill"
 category: blog
