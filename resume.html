@@ -1,8 +1,9 @@
 ---
 layout: null
-title: "Portfolio"
-permalink: /portfolio/
+title: "Résumé"
+permalink: /resume/
 redirect_from:
+  - /portfolio/
   - /about/
   - /about.html
 ---
@@ -11,13 +12,19 @@ redirect_from:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Andrew Hill | Portfolio</title>
-  <meta name="description" content="Scientist and technical founder building research teams, data systems and AI for scientific and earth data.">
+  <title>Andrew Hill | Résumé</title>
+  <meta name="description" content="I'm a PhD scientist who founded and ran a company for ten years. Now I explore the jagged edge of what AI can do in science: I take models apart, benchmark them and document what I find.">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-  <meta property="og:title" content="Andrew Hill | Portfolio">
-  <meta property="og:description" content="Scientist and technical founder building research teams, data systems and AI for scientific and earth data.">
+  <meta property="og:title" content="Andrew Hill | Résumé">
+  <meta property="og:description" content="I'm a PhD scientist who founded and ran a company for ten years. Now I explore the jagged edge of what AI can do in science: I take models apart, benchmark them and document what I find.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/img/resume-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Andrew Hill. PhD scientist who founded and ran a company for ten years.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="{{ site.baseurl }}/img/favicon.png">
   <link rel="stylesheet" href="{{ site.baseurl }}/css/portfolio.css">
 </head>
 <body>
@@ -27,8 +34,9 @@ redirect_from:
       <a class="wordmark" href="{{ site.baseurl }}/">Andrew Hill</a>
       <nav aria-label="Main navigation">
         <a href="{{ site.baseurl }}/">Blog</a>
-        <a class="role-link" href="#experience">Recall Labs</a>
         <a href="#research">Recent work</a>
+        <a class="minor-link" href="#evals">Evals</a>
+        <a class="minor-link" href="#experience">Experience</a>
         <a href="#work">Past work</a>
         <a href="#writing">Writing</a>
       </nav>
@@ -38,26 +46,24 @@ redirect_from:
       <div class="profile-overview">
         <section class="intro" aria-labelledby="intro-heading">
           <h1 id="intro-heading">Andrew Hill</h1>
-          <p class="pitch">I'm a scientist and technical founder who builds data systems and leads research and product teams. I was Chief Science Officer at CartoDB, then co-founder and CEO of Recall Labs, previously Set and Textile, for ten years.</p>
-          <p class="current-focus">Now I work on one problem: getting AI to do real work on scientific and earth data.</p>
-          <p class="credentials">PhD, University of Colorado · Biodiversity informatics<br>NYU ITP instructor · <a href="https://scholar.google.com/citations?user=UqUvFCUAAAAJ">14 peer-reviewed papers · 6,000+ citations</a></p>
+          <p class="pitch">I’m a PhD scientist who founded and ran a company for ten years. Now I explore the jagged edge of what AI can do in science: I take models apart, benchmark them and document what I find. I want to learn why parts of science have been slower than tech to adopt AI, and how to change that.</p>
+          <p class="credentials">PhD, Ecology and Evolutionary Biology, University of Colorado Boulder<br>Genomics, phylogenetics and biodiversity informatics</p>
           <div class="intro-links">
             <a class="button" href="mailto:andrewxhill@gmail.com">Email</a>
             <a id="resume" href="{{ site.baseurl }}/resume.pdf">Résumé (PDF)</a>
             <a href="https://linkedin.com/in/andrewxhill">LinkedIn</a>
+            <span class="link-pair">
+              <a href="https://github.com/andrewxhill">GitHub</a>
+              <a href="https://huggingface.co/andrewxhill">Hugging Face</a>
+            </span>
           </div>
         </section>
 
-        <section class="career-section" id="experience" aria-labelledby="experience-heading">
-          <div class="section-heading">
-            <h2 id="experience-heading">Co-founder and CEO, Recall Labs</h2>
-          </div>
-          <p class="career-context"><span class="career-date">Nov 2016 – Nov 2026</span> · Previously Set and Textile</p>
-          <div class="career-copy">
-            {% include portfolio-ceo.html %}
-          </div>
-          <p class="career-evidence"><a href="https://github.com/recallnet/electric-pelican">AI evaluation and routing code</a></p>
-        </section>
+        <dl class="facts" aria-label="Numbers">
+          <div><dt>100,000</dt><dd>developers used Textile</dd></div>
+          <div><dt>14</dt><dd><a href="https://scholar.google.com/citations?user=UqUvFCUAAAAJ">peer-reviewed papers</a></dd></div>
+          <div><dt>6,000+</dt><dd><a href="https://scholar.google.com/citations?user=UqUvFCUAAAAJ">citations</a></dd></div>
+        </dl>
 
       </div>
 
@@ -66,35 +72,34 @@ redirect_from:
           <h2 id="research-heading">Recent work</h2>
           <a href="{{ site.baseurl }}/">All posts</a>
         </div>
-        <p class="section-intro">I build and test models for ecological work, studying what they learn, how they use it, and what changes with specialization.</p>
+        <p class="section-intro">I use biodiversity data to work out where a model’s answers come from and what I can change when it gets them wrong.</p>
         <div class="entry-list">
           <article class="project">
-            <p class="project-kind">December 17, 2026</p>
+            <p class="project-kind">December 17, 2026 <span class="project-models">Molmo3 · BioCLIP 2.5</span></p>
             <div class="project-summary">
               <h3><a href="{{ site.baseurl }}/grafting-bioclip-onto-molmo3/">Grafting BioCLIP onto Molmo3 to teach an LLM to see biodiversity</a></h3>
               <p>I wired BioCLIP 2.5 into Molmo3 so it could name the species it points to in a photo. I wanted to see how knowing which animals were there would change what it said about their behavior.</p>
               <div class="project-links">
                 <a href="{{ site.baseurl }}/grafting-bioclip-onto-molmo3/">Study</a>
+                <a href="https://huggingface.co/andrewxhill/MolmoBio-4B">Model</a>
               </div>
             </div>
           </article>
           <article class="project">
-            <p class="project-kind">December 3, 2026</p>
+            <p class="project-kind">December 3, 2026 <span class="project-models">Qwen3.8 27B</span></p>
             <div class="project-summary">
-              <h3><a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">How models reason about biodiversity</a></h3>
-              <p>I tested whether multimodal models know where species live, then traced their errors and trained a model from satellite data.</p>
-              <p class="project-result"><span>Benchmark audit</span> <strong>A rule that only checks for land nearly matched the best model I tested on a published benchmark: 78.1% versus 82.0%.</strong></p>
+              <h3><a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">What does a model get from a satellite photo?</a></h3>
+              <p>I swapped satellite photos and coordinates to see what each contributes to a species-range prediction. Then I trained a model with and without coordinates to see what it could learn from satellite data.</p>
               <div class="project-links">
                 <a href="{{ site.baseurl }}/multimodal-ai-biodiversity/">Study</a>
               </div>
             </div>
           </article>
           <article class="project">
-            <p class="project-kind">November 19, 2026</p>
+            <p class="project-kind">November 19, 2026 <span class="project-models">CLIP · BioCLIP 2</span></p>
             <div class="project-summary">
-              <h3><a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">From CLIP to BioCLIP 2</a></h3>
-              <p>Biology training doubled species naming while making alive/dead recognition worse. I traced the loss inside the network and recovered recognition from the model's averaged image-patch features.</p>
-              <p class="project-result"><span>Recovered capability</span> <strong>89.6% balanced accuracy on held-out species, with species naming unchanged.</strong></p>
+              <h3><a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">What survives when a vision model specializes?</a></h3>
+              <p>I compared BioCLIP 2 with the general model it came from. I tested whether the features it reads from patches of an image could still distinguish live animals from dead ones after training on organism photos.</p>
               <div class="project-links">
                 <a href="{{ site.baseurl }}/from-clip-to-bioclip-2/">Slides and methods</a>
                 <a href="{{ site.baseurl }}/from-clip-to-bioclip-2/notes.txt">Method notes</a>
@@ -102,15 +107,84 @@ redirect_from:
             </div>
           </article>
           <article class="project">
-            <p class="project-kind">November 18, 2026</p>
+            <p class="project-kind">November 18, 2026 <span class="project-models">LLaVA-OneVision 0.5B</span></p>
             <div class="project-summary">
-              <h3><a href="{{ site.baseurl }}/frontier-model-weight-edits/">Wildlife model weight edits</a></h3>
-              <p>I used frontier AI to edit an open vision model's weights, routing animal information from its image encoder into its answers.</p>
-              <p class="project-result"><span>Held-out evaluation</span> <strong>98.3% balanced accuracy on Galápagos mockingbirds versus brown noddies, tested outside the locations used for fitting.</strong></p>
+              <h3><a href="{{ site.baseurl }}/frontier-model-weight-edits/">Can one model repair another?</a></h3>
+              <p>I worked with Claude and GPT to edit LLaVA’s weights without retraining. We changed how it uses image features and scores answer tokens to see whether it could name animals in camera-trap photos.</p>
               <div class="project-links">
                 <a href="{{ site.baseurl }}/frontier-model-weight-edits/">Study</a>
                 <a href="https://github.com/andrewxhill/frontier-model-weight-edits">Code</a>
               </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="evals-heading" class="work-section evals-section" id="evals">
+        <div class="section-heading">
+          <h2 id="evals-heading">Evals and benchmarks</h2>
+        </div>
+        <div class="entry-list">
+          <article class="project">
+            <p class="project-kind">2026</p>
+            <div class="project-summary">
+              <h3><a href="https://heft.earth/bellwether/">Bellwether</a></h3>
+              <p>I built a forecasting benchmark for AI agents, starting with six open questions about Monterey Bay this winter.</p>
+              <div class="project-links">
+                <a href="https://heft.earth/bellwether/">Benchmark</a>
+              </div>
+            </div>
+          </article>
+          <article class="project">
+            <p class="project-kind">2025</p>
+            <div class="project-summary">
+              <h3><a href="https://github.com/recallnet/electric-pelican">Electric Pelican</a></h3>
+              <p>I built an eval system that ranks LLMs by task in head-to-head tournaments, then routes each task to the best model or chain of models.</p>
+              <div class="project-links">
+                <a href="https://github.com/recallnet/electric-pelican">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project">
+            <p class="project-kind">2025</p>
+            <div class="project-summary">
+              <h3><a href="https://github.com/recallnet/air-coding-arena">Air Coding Arena</a></h3>
+              <p>I built a contest where coding agents take the same issue and the merged pull request wins.</p>
+              <div class="project-links">
+                <a href="https://github.com/recallnet/air-coding-arena">Rankings</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="experience-heading" class="work-section experience-section" id="experience">
+        <div class="section-heading">
+          <h2 id="experience-heading">Experience</h2>
+        </div>
+        <div class="entry-list">
+          <article class="project">
+            <p class="project-kind">Nov 2016 – Nov 2026</p>
+            <div class="project-summary">
+              <h3>Co-founder and CEO, Recall Labs</h3>
+{% include portfolio-ceo.html %}
+            </div>
+          </article>
+          <article class="project">
+            <p class="project-kind">2012 – 2016 <span class="project-models">New York</span></p>
+            <div class="project-summary">
+              <h3>Chief Science Officer, CartoDB (now CARTO)</h3>
+              <ul>
+                <li>Took CartoDB, with its founders, from a project inside Vizzuality to a venture-backed SaaS company for mapping and spatial analysis. Governments, banks, newsrooms and NGOs used it.</li>
+                <li>Grew the New York office from 1 to 15+ people and raised $30M as part of the executive team.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project">
+            <p class="project-kind">2014 – 2015</p>
+            <div class="project-summary">
+              <h3>Adjunct Professor, NYU Tisch, Interactive Telecommunications Program</h3>
+              <p>Designed and taught Maps, Lies, and Storytelling, a graduate course on bias and distortion in maps.</p>
             </div>
           </article>
         </div>
@@ -156,7 +230,7 @@ redirect_from:
           </div>
         </div>
         <div class="past-group">
-          <h3 class="group-heading">Developer platforms and AI tools</h3>
+          <h3 class="group-heading">Developer platforms</h3>
           <div class="entry-list">
             <article class="project">
               <div class="project-summary">
@@ -168,14 +242,6 @@ redirect_from:
                 </div>
               </div>
             </article>
-          </div>
-          <div class="supporting-work">
-            <p>Other AI projects</p>
-            <div class="project-links">
-              <a href="https://blog.recall.network/model-arena-gpt-5-predictions-v-reality">Model Arena study</a>
-              <a href="https://github.com/recallnet/llm-tournament-benchmark">Beam benchmark</a>
-              <a href="https://github.com/recallnet/air-coding-arena">Air Coding Arena rankings</a>
-            </div>
           </div>
         </div>
       </section>
@@ -293,7 +359,7 @@ redirect_from:
       </section>
     </main>
 
-    <footer class="site-footer">Andrew Hill · Bay Area, CA</footer>
+    <footer class="site-footer">Andrew Hill · Bay Area, CA · <time datetime="{{ site.time | date: '%Y-%m' }}">Updated {{ site.time | date: "%B %Y" }}</time></footer>
   </div>
 </body>
 </html>
