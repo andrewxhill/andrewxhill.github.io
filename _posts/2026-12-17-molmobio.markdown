@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Grafting BioCLIP onto Molmo3 to teach an LLM to see biodiversity"
+subtitle: "I wired BioCLIP 2.5 into Molmo3 so it could name the species it points to in a photo."
 date: 2026-12-17
 author: "Andrew Hill"
 category: blog

@@ -3,12 +3,12 @@ title: andrewxhill
 header-img: img/home-bg.jpg
 email: andrewxhill@gmail.com
 description: "something i once said"
+meta_description: "I'm a PhD scientist who founded and ran a company for ten years. Now I explore the jagged edge of what AI can do in science: I take models apart, benchmark them and document what I find."
 baseurl: ""
 url: "https://andrewxhill.com"
 twitter_username: andrewxhill
 linkedin_username: andrewxhill
 github_username:  andrewxhill
-facebook_username:  andrewxhill
 quote: "the city must never be confused with the words that describe it"
 
 # Build settings
